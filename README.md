@@ -102,6 +102,8 @@ Akış: araştırma → metin → ses → görsel → kurgu → teslim → kapak
 | `assets/` | Sentetik SFX (hazır), müzik, harita verisi, lisans kaydı |
 
 ## Gizlilik ve lisans
+- Şablon [MIT](LICENSE) lisanslıdır: kullan, değiştir, paylaş; yalnız lisans notunu koru. Ürettiğin videolar ve kanalın senindir.
+  Kurulumda inen fontlar, harita verisi, programlar ve ek skill'ler kendi lisanslarına tabidir (`assets/LICENSES.md`).
 - `.gitignore` bölümlerini, fikir havuzunu, logolarını, medyayı, `.env` ve `.mcp.json` dosyalarını dışarıda tutar.
   Private depoda bölüm metinlerini sürümlemek istersen `.gitignore` içindeki "kanal içeriği" bloğunu kaldır.
 - Kullandığın her görsel, müzik ve font için `assets/LICENSES.md`'ye satır ekle. Para kazanan kanalda NC lisanslı görsel kullanma.
