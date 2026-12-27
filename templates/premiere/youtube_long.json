@@ -1,0 +1,14 @@
+{
+  "name": "youtube_long",
+  "verified": "2026-10-22",
+  "intro": false,
+  "sequence": { "format": "L1080", "fps": 30 },
+  "tracks": { "main": 0, "outro": 1, "overlay": 2, "dialog": 0, "music": 1, "sfx": 2 },
+  "overlays": {
+    "fadeFromBlack": "templates/premiere/overlays/fade_from_black_2s.mov"
+  },
+  "open": { "overlay": "fadeFromBlack", "at": 0, "dialogFadeIn": 2.0, "musicFadeIn": 3.0 },
+  "toOutro": { "overlap": 1.2, "dialogFadeOut": 1.2 },
+  "close": { "musicFadeOut": 2.0 },
+  "silenceDb": -60
+}

@@ -1,0 +1,15 @@
+{
+  "name": "reels_short",
+  "sequence": { "format": "V1080", "fps": 30, "name": "<slug>_REELS_V1080" },
+  "tracks": { "video": 0, "ident": 1, "vo": 0, "sfx": 1, "brandSfx": 2, "music": 3 },
+  "assets": {
+    "ident": "templates/premiere/overlays/identslot_V1080_v001.mov",
+    "identSfx": "brand/logo/ident_sfx.wav",
+    "outro": "brand/logo/outro_V1080_v001.mov",
+    "outroSfx": "brand/logo/ident_sfx.wav"
+  },
+  "ident": { "afterVoLine": 1, "offset": 0.05, "duration": 1.3 },
+  "outro": { "at": "videoEnd", "duration": 3.0 },
+  "audio": { "voLufs": -16, "deliverLufs": -14, "truePeak": -1.5 },
+  "aeRule": { "identWindow": { "after": 1, "dur": 1.3 } }
+}

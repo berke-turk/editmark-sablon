@@ -1,0 +1,10 @@
+# Metin dosyaları depoda LF, Windows'ta CRLF çıkar
+* text=auto
+
+# İkili dosyalar
+*.png binary
+*.jpg binary
+*.wav binary
+*.mov binary
+*.aep binary
+*.prproj binary

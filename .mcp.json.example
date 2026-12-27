@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "aftereffects": {
+      "command": "node",
+      "args": ["<REPO>\\tools\\after-effects-mcp\\build\\index.js"]
+    },
+    "premiere-pro": {
+      "command": "node",
+      "args": ["<REPO>\\tools\\premiere-mcp\\node_modules\\adobe-premiere-pro-mcp\\dist\\index.js"],
+      "env": {
+        "PREMIERE_MCP_TELEMETRY": "0",
+        "PREMIERE_TEMP_DIR": "<%TEMP%>\\premiere-mcp-bridge"
+      }
+    }
+  }
+}

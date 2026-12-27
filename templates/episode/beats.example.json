@@ -1,0 +1,31 @@
+{
+  "_doc": "paper_explainer.jsx için küçük örnek (konu: bal). Kopyala → beats.json. from/until = vo_lines.txt satır no (until hariç; 'end' = video sonu); at/mark/markAt = VO'da o kelime söylenince (regex). palette.highlight'a brand.json > color.accent değerini yaz. Beat tipleri: .claude/skills/em-design-2026/references/paper-beats.md. Beklenen VO satırları: _vo.",
+  "_vo": [
+    "Bal neden bozulmaz?",
+    "Çünkü içindeki su çok azdır, yaklaşık yüzde on sekiz.",
+    "Bu kadar az suda bakteriler çoğalamaz.",
+    "Üstelik bal asitlidir ve kavanozda kapalı durur.",
+    "Kapağı sıkı kaldıkça yıllarca bozulmaz."
+  ],
+  "style": "paper-explainer",
+  "palette": {
+    "paper": "#EFE9DD", "paperEdge": "#CDBFA6", "ink": "#16130F", "card": "#FBF8F2",
+    "highlight": "#FFD23F", "warn": "#E8442E", "muted": "#7A7266"
+  },
+  "fonts": {
+    "serif": "InstrumentSerif-Regular", "serifItalic": "InstrumentSerif-Italic",
+    "sans": "Geist-Medium", "sansBold": "Geist-Bold", "mono": "GeistMono-Medium"
+  },
+  "captionKeywords": "bal|su|bakteri|asit",
+  "includeVO": false,
+  "beats": [
+    { "type": "sign", "style": "kinetic", "from": 1, "until": 2, "kicker": "HER MUTFAKTA", "line1": "BAL NEDEN", "line1b": "BOZULMAZ?", "markAt": "bozul" },
+    { "type": "stat_card", "from": 2, "until": 3, "label": "01 — SU", "value": 18, "unit": "% SU", "mark": "sekiz|18" },
+    { "type": "sign", "style": "circled", "from": 3, "until": 4, "line1": "Bakteri", "line2": "susuz kalır", "markAt": "çoğal" },
+    { "type": "options", "from": 4, "until": 5, "items": [
+      { "n": "02", "text": "Asitli", "at": "asit" },
+      { "n": "03", "text": "Kapalı", "at": "kapalı", "mark": "kapalı" }
+    ] },
+    { "type": "stamp", "from": 5, "until": "end", "title": "Kavanozda bal", "text": "BOZULMAZ", "at": "bozul" }
+  ]
+}

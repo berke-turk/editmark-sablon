@@ -1,0 +1,45 @@
+{
+  "_doc": "App promo temaları. Açıklama: .claude/skills/em-app-promo/references/themes.md. Fontlar PostScript adı; money = ₺ içeren font. accent: null ise marka ana rengi kullanılır.",
+  "liquid-light": {
+    "color": { "bg": "#F4F5F8", "ink": "#0B0B0F", "muted": "#6B6F7B", "accent": null, "bgBlobs": ["#A7C4FF", "#FFC6E0", "#C9F2E3", "#FFE3B0"] },
+    "font": { "display": "InterTight-SemiBold", "body": "Inter24pt-Medium", "accent": "InstrumentSerif-Italic", "money": "InterTight-SemiBold" },
+    "glass": { "mode": "liquid", "blur": 28, "tint": "#FFFFFF", "tintOpacity": 38, "edgeOpacity": 50, "refractPx": 40, "shadowOpacity": 22, "radius1080": 36 },
+    "bg": { "type": "blobs", "blobBlur": 320, "grain": 2 },
+    "motion": { "feel": "spring", "inFrames": 16, "outFrames": 10, "stagger": 3, "pushIn": 0.08 }
+  },
+  "midnight-glass": {
+    "color": { "bg": "#07080D", "ink": "#F5F6FA", "muted": "#8A8FA0", "accent": null, "bgBlobs": ["@accent", "#3B5BFF"] },
+    "font": { "display": "GeneralSans-Semibold", "body": "Inter24pt-Regular", "accent": "GeistMono-Regular", "money": "GeneralSans-Semibold" },
+    "glass": { "mode": "frosted", "blur": 40, "tint": "#FFFFFF", "tintOpacity": 8, "edgeOpacity": 40, "refractPx": 25, "shadowOpacity": 30, "radius1080": 32 },
+    "bg": { "type": "blobs", "blobBlur": 380, "grain": 4 },
+    "motion": { "feel": "expo", "inFrames": 14, "outFrames": 9, "stagger": 3, "pushIn": 0.06 }
+  },
+  "aurora-mesh": {
+    "color": { "bg": "#0A0614", "ink": "#FFFFFF", "muted": "#9A93B0", "accent": null, "bgBlobs": ["#7A5CFF", "#00D1FF", "#FF5FD2"] },
+    "font": { "display": "ClashDisplay-Semibold", "body": "Satoshi-Medium", "accent": "Satoshi-Medium", "money": "Manrope-Bold" },
+    "glass": { "mode": "frosted", "blur": 60, "tint": "#FFFFFF", "tintOpacity": 10, "edgeOpacity": 45, "refractPx": 30, "shadowOpacity": 25, "radius1080": 40 },
+    "bg": { "type": "fractalMesh", "evolutionSpeed": 20, "blur": 80, "grain": 4 },
+    "motion": { "feel": "fluid", "inFrames": 18, "outFrames": 12, "stagger": 4, "pushIn": 0.1 }
+  },
+  "soft-clay": {
+    "color": { "bg": "#F6EFE6", "ink": "#2A2420", "muted": "#8C8077", "accent": null, "bgBlobs": ["#FFD6BA", "#C8E6C9", "#FFE9A8"] },
+    "font": { "display": "BricolageGrotesque48pt-Bold", "body": "Manrope-Medium", "accent": "Fraunces72pt-SemiBold", "money": "Manrope-Bold" },
+    "glass": { "mode": "frosted", "blur": 20, "tint": "#FFF8F0", "tintOpacity": 55, "edgeOpacity": 35, "refractPx": 0, "shadowOpacity": 18, "radius1080": 44 },
+    "bg": { "type": "blobs", "blobBlur": 260, "grain": 3 },
+    "motion": { "feel": "bouncy", "inFrames": 15, "outFrames": 10, "stagger": 4, "pushIn": 0.05 }
+  },
+  "neo-brutal-pop": {
+    "color": { "bg": "#FFE14D", "ink": "#111111", "muted": "#333333", "accent": null, "bgBlobs": [] },
+    "font": { "display": "Unbounded-Black", "body": "SpaceGrotesk-Medium", "accent": "Anton-Regular", "money": "SpaceGrotesk-Bold" },
+    "glass": { "mode": "none", "blur": 0, "tint": "#FFFFFF", "tintOpacity": 100, "edgeOpacity": 100, "refractPx": 0, "shadowOpacity": 100, "radius1080": 18, "hardShadowPx": 10, "strokePx": 6 },
+    "bg": { "type": "flat", "grain": 0 },
+    "motion": { "feel": "snap", "inFrames": 8, "outFrames": 6, "stagger": 2, "pushIn": 0 }
+  },
+  "editorial-mono": {
+    "color": { "bg": "#0E0E0E", "ink": "#EDEBE6", "muted": "#7D7A74", "accent": null, "bgBlobs": [] },
+    "font": { "display": "Fraunces72pt-Regular", "body": "InterTight-Regular", "accent": "InstrumentSerif-Italic", "money": "InterTight-Medium" },
+    "glass": { "mode": "frosted", "blur": 30, "tint": "#FFFFFF", "tintOpacity": 6, "edgeOpacity": 30, "refractPx": 0, "shadowOpacity": 35, "radius1080": 24 },
+    "bg": { "type": "flat", "grain": 5 },
+    "motion": { "feel": "expo", "inFrames": 20, "outFrames": 14, "stagger": 5, "pushIn": 0.04 }
+  }
+}

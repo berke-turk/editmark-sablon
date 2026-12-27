@@ -1,0 +1,87 @@
+# editmark şablonu: depoya yalnız "sistem" girer (skill'ler, script'ler, şablonlar, genel notlar).
+# Kanalın içeriği (bölümler, fikir havuzu, araştırmalar, logo, ortak logoları) varsayılan olarak dışarıda kalır.
+# Medya, render, Adobe proje dosyaları ve kurulumla gelen araçlar her makinede yeniden üretilir (README.md > Kurulum).
+
+# --- gizli / kişisel -------------------------------------------------------------------------
+.env
+*.key
+*.pem
+*.pfx
+*.p12
+.rnd
+# setup-mcp.ps1 her makinede kendi yollarıyla üretir (örnek: .mcp.json.example)
+.mcp.json
+.claude/settings.local.json
+# yanlış yönlendirmeden kalan boş dosyalar (ör. `pip install x>=0.26.0` → "0.26.0")
+/[0-9]*.[0-9]*.[0-9]*
+
+# --- kanal içeriği (private depoda sürümlemek istersen bu bloğu kaldır) ---------------------------------------------------------------
+# bölümler: senaryo, VO, edit-plan, render — yeni bölüm: scripts/tools/new-episode.ps1 (templates/episode/)
+/projects/
+# fikir havuzu (kurallar ideas/README.md'de kalır)
+ideas/*
+!ideas/README.md
+# bölüm/konu araştırmaları ve radarlar (genel notlar library/*.md kalır)
+library/research/
+# marka: logo, wordmark, avatar, ident/outro videoları, logo AE projesi
+brand/logo/*
+!brand/logo/README.md
+# ortak / kaynak logoları (nasıl ekleneceği assets/partners/README.md'de)
+assets/partners/*
+!assets/partners/README.md
+# markalı Premiere overlay'leri (ident slot, ortak logosu); genel kararma overlay'leri kalır
+templates/premiere/overlays/ident*
+templates/premiere/overlays/partner_*
+
+# --- kurulumla gelenler (scripts/setup/*.ps1 yeniden kurar) ----------------------------------
+# kök tools/ (scripts/tools/ DEĞİL — eğik çizgisiz "tools/" onu da dışlıyordu)
+/tools/
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+# fonts.ps1 resmi kaynaklardan (Google Fonts, Geist, Fontshare) indirir
+assets/fonts/
+
+# --- Adobe proje dosyaları ve otomatik kayıtlar ------------------------------------------------
+*.aep
+*.aepx
+*.prproj
+*.aep.bak
+*.prproj.bak
+*Auto-Save*/
+Adobe Premiere Pro Audio Previews/
+Adobe Premiere Pro Video Previews/
+aes/
+
+# --- medya (her yerde) -------------------------------------------------------------------------
+*.mp4
+*.mov
+*.mxf
+*.braw
+*.r3d
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.psd
+
+# --- assets ------------------------------------------------------------------------------------
+assets/music/*
+assets/footage/*
+# harita verileri (kamu malı, büyük) — indirme: em-design-2026/references/maps.md > Kabartma
+assets/maps/naturalearth/
+assets/maps/kiepert/
+assets/maps/istanbul1922/
+assets/maps/terrain/
+assets/flags/*.png
+!assets/**/README.md
+# kendi ürettiğimiz sentetik SFX (make-sfx.ps1) — generator'lar kullanır, küçük
+!assets/sfx/synth/*.wav
+
+# --- Premiere şablon videoları ------------------------------------------------------------------
+# yalnız genel kararma overlay'leri (dip_to_black, fade_from_black); markalılar dışarıda
+!templates/premiere/overlays/*.mov
+templates/premiere/overlays/ident*
+templates/premiere/overlays/partner_*

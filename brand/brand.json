@@ -1,0 +1,114 @@
+{
+  "channel": {
+    "_doc": "em-kanal-kur skill'i doldurur. name \"KANAL ADI\" kaldıkça kanal kurulmamış sayılır.",
+    "name": "KANAL ADI",
+    "handle": "@kanaladi",
+    "wordmark": {
+      "word": "kanal",
+      "tail": "adı"
+    },
+    "language": "tr",
+    "tagline": "",
+    "niche": "",
+    "scope": "Yalnızca kanalın kendi videoları. Müşteri/dış projeler bu ismi, handle'ı ve outro'yu kullanmaz."
+  },
+  "color": {
+    "bg": "#0B0B0F",
+    "surface": "#16161D",
+    "ink": "#F4F2EE",
+    "muted": "#8C8A93",
+    "accent": "#FFD23F",
+    "accent2": "#4C7DFF",
+    "warn": "#FF5A36",
+    "subtitleBox": "#0B0B0FCC"
+  },
+  "font": {
+    "display": "Geist-Bold",
+    "displayFallback": "InterTight-Bold",
+    "body": "Geist-Medium",
+    "bodyFallback": "Inter24pt-Medium",
+    "mono": "GeistMono-Regular",
+    "subtitle": "Geist-SemiBold",
+    "subtitleShort": "Montserrat-ExtraBold",
+    "impact": "Anton-Regular",
+    "displayTrend": "ClashDisplay-Semibold",
+    "serifAccent": "InstrumentSerif-Italic",
+    "pixel": "GeistPixel-Square"
+  },
+  "type": {
+    "titleSize1080": 120,
+    "lowerThirdName1080": 54,
+    "lowerThirdRole1080": 32,
+    "subtitle1080": 52,
+    "subtitleVertical": 72,
+    "tracking": -20
+  },
+  "motion": {
+    "fpsLong": 24,
+    "fpsTalk": 30,
+    "inFrames": 14,
+    "outFrames": 10,
+    "holdSeconds": 3.5,
+    "easeIn": [
+      0.16,
+      1,
+      0.3,
+      1
+    ],
+    "easeOut": [
+      0.7,
+      0,
+      0.84,
+      0
+    ],
+    "aeInfluenceIn": 85,
+    "aeInfluenceOut": 70,
+    "overshoot": 0.04
+  },
+  "layout": {
+    "marginX1080": 120,
+    "marginY1080": 96,
+    "lowerThirdY1080": 860,
+    "verticalSafe": {
+      "top": 220,
+      "bottom": 420,
+      "left": 60,
+      "right": 140
+    }
+  },
+  "audio": {
+    "dialogLUFS": -14,
+    "musicUnderDialogDb": -22,
+    "sfxPeakDb": -6
+  },
+  "styles": {
+    "_menu": ".claude/skills/editmark/references/style-menu.md",
+    "kinetik-atlas": {
+      "sea": "#0E1A22",
+      "landDesat": 0.2,
+      "landDarken": 0.38,
+      "borderAlpha": 0.25,
+      "fillAlpha": 0.45,
+      "rivalAlpha": 0.55,
+      "glowRadius": 40,
+      "labelFont": "ArchivoExpanded-Black",
+      "labelSmallFont": "ArchivoExpanded-Bold",
+      "numberFont": "Anton-Regular",
+      "hudFont": "GeistMono-Regular",
+      "kiepert": {
+        "_not": "Kağıt harita teması (relief_map.py theme 'kiepert'): renkler 1908 tarihli kamu malı bir haritadan örneklendi. paperTexture isteğe bağlı (kendi kağıt dokun).",
+        "paper": "#F3DFC5",
+        "land": "#FAE9D5",
+        "hill": "#B58B6E",
+        "hillDeep": "#755C46",
+        "sea": "#CDBEA1",
+        "coast": "#79A091",
+        "ink": "#2C2822",
+        "hillGamma": 0.9,
+        "coastWidth": 2,
+        "coastFade": 12,
+        "paperTexture": "assets/maps/kiepert/paper_tex.jpg"
+      }
+    }
+  }
+}

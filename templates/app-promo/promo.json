@@ -1,0 +1,31 @@
+{
+  "_doc": "Her app promo projesi için kopyala: projects/<tarih>_<app>-promo/promo.json. scripts/ae/app_promo.jsx bunu okur. Zamanlar saniye.",
+  "brand": {
+    "name": "",
+    "slogan": "",
+    "logo": "media/logo.png",
+    "colors": { "primary": "", "dark": "", "light": "" },
+    "fontOverride": { "display": "", "body": "" },
+    "cta": { "text": "Hemen indir", "stores": ["appstore", "googleplay"], "url": "" }
+  },
+  "theme": "midnight-glass",
+  "formats": ["V1080", "L1080"],
+  "fps": 30,
+  "duration": 30,
+  "music": { "file": "music/track.wav", "bpm": 120, "offset": 0 },
+  "vo": { "file": "", "srt": "" },
+  "assets": {
+    "screens": ["media/screens/01.png"],
+    "recordings": [],
+    "device": "2d-iphone"
+  },
+  "beats": [
+    { "type": "hook_text", "from": 0, "to": 2, "text": "Problem cümlesi", "sfx": "whoosh_in" },
+    { "type": "logo_reveal", "from": 2, "to": 4.5, "style": "glass_morph", "sfx": "riser_hit" },
+    { "type": "feature", "from": 4.5, "to": 10.5, "title": "Özellik 1", "screen": "media/screens/01.png", "ui": "tap_then_card", "sfx": ["tap", "whoosh_soft"] },
+    { "type": "feature", "from": 10.5, "to": 16.5, "title": "Özellik 2", "screen": "media/screens/02.png", "ui": "notification_stack", "sfx": ["ding"] },
+    { "type": "feature", "from": 16.5, "to": 22.5, "title": "Özellik 3", "screen": "media/screens/03.png", "ui": "theme_switch", "sfx": ["swoosh_soft"] },
+    { "type": "proof", "from": 22.5, "to": 26, "counter": { "to": 0, "suffix": "" }, "sfx": ["ticks"] },
+    { "type": "cta", "from": 26, "to": 30, "sfx": ["hit"] }
+  ]
+}
